@@ -10,7 +10,7 @@ I studied computational linguistics at Huazhong University of Science and Techno
 
 [![MixYouth career studio](https://raw.githubusercontent.com/AromaticLQY/Vibe-learning/main/preview.webp)](https://aromaticlqy.github.io/Vibe-learning/)
 
-What should a second-year student keep when they switch from product design to graduate research? Follow a fictional student through a campus project. Compare skill maps, change the weekly workload, collect work samples and prepare a question for a mentor. The public walkthrough uses scripted examples and local storage.
+What should a second-year student keep when they switch from product design to graduate research? Follow a fictional student through a campus project. Compare skill maps, change the weekly workload, collect work samples and prepare a question for a mentor. The [planner](https://aromaticlqy.github.io/Vibe-learning/#assistant) checks fictional opportunities against the student’s availability. Optional on-device AI can critique a sample. Review the draft before saving it to the week’s plan. The model download is about 500 MB.
 
 I design the product workflows and build prototypes with AI coding tools. I’m particularly interested in what students can still do on their own after receiving help. My [separate decision exercise](https://aromaticlqy.github.io/Vibe-learning/practice.html) pairs with a [proposed delayed assessment](https://github.com/AromaticLQY/Vibe-learning#try-the-exercise). The exercise has yet to be tested with students.
 
@@ -18,8 +18,8 @@ I design the product workflows and build prototypes with AI coding tools. I’m 
 
 | Try it now | What you can verify | Implementation |
 | --- | --- | --- |
-| [LLM Classroom](https://aromaticlqy.github.io/llm-learning-classroom/) | Set temperature to zero, repeat a seeded experiment and export the distribution. | [Classroom and tests](https://github.com/AromaticLQY/llm-learning-classroom) |
-| [VibeTasker](https://aromaticlqy.github.io/ai_vibe_coding_demo/) | Edit a deadline, inspect the operation and undo the change. The browser sandbox has a matching local SQLite version. | [FastAPI and tests](https://github.com/AromaticLQY/ai_vibe_coding_demo) |
+| [LLM Classroom](https://aromaticlqy.github.io/llm-learning-classroom/) | Freeze a baseline, measure changes in probability and export paired experiments. | [Classroom and tests](https://github.com/AromaticLQY/llm-learning-classroom) |
+| [VibeTasker](https://aromaticlqy.github.io/ai_vibe_coding_demo/) | Tick acceptance checks, inspect the update and undo it. The browser sandbox has a matching local SQLite version. | [FastAPI and tests](https://github.com/AromaticLQY/ai_vibe_coding_demo) |
 
 ## Collaboration
 
