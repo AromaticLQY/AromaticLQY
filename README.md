@@ -6,11 +6,13 @@ I studied computational linguistics at Huazhong University of Science and Techno
 
 ## MixYouth
 
-**[Live workspace · 中文](https://stellartrack-campus-os.likecf0624.chatgpt.site/app/discussion)** · [Bilingual case](https://aromaticlqy.github.io/Vibe-learning/) · [Audit AI advice](https://aromaticlqy.github.io/Vibe-learning/review.html)
+**[Try MixYouth in English or Chinese](https://aromaticlqy.github.io/Vibe-learning/)** · [Review a real model failure](https://aromaticlqy.github.io/Vibe-learning/?replay=1#assistant) · [Compare 144 judgments](https://aromaticlqy.github.io/Vibe-learning/results.html)
 
 [![MixYouth career studio](https://raw.githubusercontent.com/AromaticLQY/Vibe-learning/main/preview.webp)](https://aromaticlqy.github.io/Vibe-learning/)
 
 An internship asks for eight weeks and a prototype. Lin has seven weeks and interview notes. Finding an extra week fixes only one problem. I’m interested in whether students can make that distinction independently after an AI conversation.
+
+In one English replay, a 7B model identified both missing requirements, then approved the application when only the duration changed. That is why the studio keeps work samples visible beside the conversation. In a separate [bilingual evaluation](https://github.com/AromaticLQY/Vibe-learning/tree/main/evals), asking the model to check evidence first improved joint accuracy from 8/24 to 15/24 and introduced a new false approval. All cases are fictional.
 
 I use Codex to build prototypes, draft evaluations and test changes. My focus is deciding which advice a student should be able to check, what needs confirmation and how to spot a plausible answer that misses the point. [One product decision](https://github.com/AromaticLQY/Vibe-learning#what-changed-during-development) came from a model that passed its generation test and answered a library question with travel advice.
 
