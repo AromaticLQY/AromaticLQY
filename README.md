@@ -6,21 +6,22 @@ I studied computational linguistics at Huazhong University of Science and Techno
 
 ## MixYouth
 
-**[Explore MixYouth in English or Chinese →](https://aromaticlqy.github.io/Vibe-learning/)** · No sign-in
+**[Live workspace · 中文](https://stellartrack-campus-os.likecf0624.chatgpt.site/app/discussion)** · [Bilingual case](https://aromaticlqy.github.io/Vibe-learning/) · [Audit AI advice](https://aromaticlqy.github.io/Vibe-learning/review.html)
 
 [![MixYouth career studio](https://raw.githubusercontent.com/AromaticLQY/Vibe-learning/main/preview.webp)](https://aromaticlqy.github.io/Vibe-learning/)
 
-What should a second-year student keep when they switch from product design to graduate research? Follow a fictional student through a campus project. Compare skill maps, change the weekly workload, collect work samples and prepare a question for a mentor. The [planner](https://aromaticlqy.github.io/Vibe-learning/#assistant) checks fictional opportunities against the student’s availability. Optional on-device AI can critique a sample. Review the draft before saving it to the week’s plan. The model download is about 500 MB.
+An internship asks for eight weeks and a prototype. Lin has seven weeks and interview notes. Finding an extra week fixes only one problem. I’m interested in whether students can make that distinction independently after an AI conversation.
 
-I design the product workflows and build prototypes with AI coding tools. I’m particularly interested in what students can still do on their own after receiving help. My [separate decision exercise](https://aromaticlqy.github.io/Vibe-learning/practice.html) pairs with a [proposed delayed assessment](https://github.com/AromaticLQY/Vibe-learning#try-the-exercise). The exercise has yet to be tested with students.
+I use Codex to build prototypes, draft evaluations and test changes. My focus is deciding which advice a student should be able to check, what needs confirmation and how to spot a plausible answer that misses the point. [One product decision](https://github.com/AromaticLQY/Vibe-learning#what-changed-during-development) came from a model that passed its generation test and answered a library question with travel advice.
 
-## Other projects
+## Three checks you can run
 
-| Try it now | What you can verify | Implementation |
+| Try it | Question | Evidence |
 | --- | --- | --- |
-| [LLM Classroom](https://aromaticlqy.github.io/llm-learning-classroom/) | Freeze a baseline, measure changes in probability and export paired experiments. | [Classroom and tests](https://github.com/AromaticLQY/llm-learning-classroom) |
-| [VibeTasker](https://aromaticlqy.github.io/ai_vibe_coding_demo/) | Tick acceptance checks, inspect the update and undo it. The browser sandbox has a matching local SQLite version. | [FastAPI and tests](https://github.com/AromaticLQY/ai_vibe_coding_demo) |
+| [MixYouth](https://aromaticlqy.github.io/Vibe-learning/review.html) | Does a student change a correct decision after misleading advice? | [Bilingual cases and scoring code](https://github.com/AromaticLQY/Vibe-learning/tree/main/evals) · No student outcomes claimed |
+| [LLM Classroom](https://aromaticlqy.github.io/llm-learning-classroom/#challenge) | A label appeared zero times. Was it impossible or merely unlikely? | [Six prediction and transfer tasks](https://github.com/AromaticLQY/llm-learning-classroom) |
+| [VibeTasker](https://aromaticlqy.github.io/ai_vibe_coding_demo/#review) | Can a pasted checklist let unfinished work count as done? | [Replay the bug and fix](https://github.com/AromaticLQY/ai_vibe_coding_demo) · 8/12 to 12/12 on these API cases |
 
 ## Collaboration
 
-I’m open to remote collaborations on career learning, bilingual evaluation and AI literacy. I can contribute Chinese and English scenarios, prototypes and scoring guides. I’d welcome a second opinion on how to score the [sample answers](https://github.com/AromaticLQY/Vibe-learning#review-guide).
+I’m interested in remote work on AI-assisted career learning and bilingual evaluation. A collaboration I’d welcome is an independent review of [which evidence counts](https://github.com/AromaticLQY/Vibe-learning#review-guide) before piloting a delayed assessment with students.
